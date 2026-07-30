@@ -4,7 +4,7 @@ import { MapPin, PhoneCall, Mail, Clock } from 'lucide-react'
 export default function Contact() {
   return (
     <>
-      <section className="pt-40 pb-20 bg-stone-100/60">
+      <section className="pt-32 pb-16 md:pt-40 md:pb-20 bg-stone-100/60">
         <div className="mx-auto max-w-7xl px-6 text-center">
           <p className="eyebrow mb-4">Get in Touch</p>
           <h1 className="section-heading">Let's find your home</h1>

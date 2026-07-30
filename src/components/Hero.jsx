@@ -4,18 +4,17 @@ import { Search, MapPin, Home as HomeIcon, DollarSign, ArrowRight } from 'lucide
 
 export default function Hero() {
   return (
-    <section className="relative min-h-screen flex items-end overflow-hidden">
-      <div className="absolute inset-0">
-        <img
-          src="https://images.unsplash.com/photo-1568605114967-8130f3a36994?auto=format&fit=crop&w=2000&q=80"
-          alt="Luxury modern home exterior"
-          className="h-full w-full object-cover"
+    <section className="relative min-h-[100vh] flex flex-col justify-end">
+      <div className="absolute inset-0 overflow-hidden">
+        <div 
+          className="absolute inset-0 bg-cover bg-center bg-no-repeat"
+          style={{ backgroundImage: `url('https://images.unsplash.com/photo-1568605114967-8130f3a36994?auto=format&fit=crop&w=2000&q=80')` }}
         />
         <div className="absolute inset-0 bg-gradient-to-t from-charcoal-950 via-charcoal-950/60 to-charcoal-950/20" />
         <div className="absolute inset-0 bg-gradient-to-r from-charcoal-950/70 via-charcoal-950/10 to-transparent" />
       </div>
 
-      <div className="relative z-10 mx-auto max-w-7xl w-full px-6 pt-40 pb-44">
+      <div className="relative z-10 mx-auto max-w-7xl w-full px-6 pt-32 pb-24 md:pt-40 md:pb-44">
         <motion.p initial={{ opacity: 0, y: 16 }} animate={{ opacity: 1, y: 0 }} transition={{ duration: 0.7 }} className="eyebrow text-brass-200 mb-5">
           EstateHaus — Luxury Realty Since 2005
         </motion.p>
@@ -54,7 +53,7 @@ export default function Hero() {
         initial={{ opacity: 0, y: 40 }}
         animate={{ opacity: 1, y: 0 }}
         transition={{ duration: 0.8, delay: 0.5 }}
-        className="relative z-20 mx-auto max-w-6xl w-full px-6 -mb-9"
+        className="relative z-20 mx-auto max-w-6xl w-full px-6 -mb-6 md:-mb-9"
       >
         <form onSubmit={(e) => e.preventDefault()} className="glass-card rounded-2xl shadow-glass px-6 py-6 grid grid-cols-1 md:grid-cols-4 gap-4 items-end">
           <label className="block">

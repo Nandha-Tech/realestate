@@ -2,10 +2,11 @@
 @tailwind components;
 @tailwind utilities;
 
-html { scroll-behavior: smooth; }
+html { scroll-behavior: smooth; overflow-x: hidden; }
 
 body {
   @apply bg-stone-50 text-charcoal-900 font-body antialiased;
+  overflow-x: hidden;
 }
 
 ::selection { background: #B08D57; color: #F8F5EF; }

@@ -13,7 +13,7 @@ export default function PropertyDetail() {
   const property = properties.find((p) => p.id === id) || properties[0]
 
   return (
-    <section className="pt-32 pb-28">
+    <section className="pt-24 pb-16 md:pt-32 md:pb-28">
       <div className="mx-auto max-w-7xl px-6">
         <Link to="/properties" className="inline-flex items-center gap-2 text-sm text-charcoal-900/60 hover:text-brass-600 transition-colors mb-8">
           <ArrowLeft size={15} /> Back to all properties
@@ -28,7 +28,7 @@ export default function PropertyDetail() {
           </div>
         </motion.div>
 
-        <div className="mt-12 grid grid-cols-1 lg:grid-cols-3 gap-14">
+        <div className="mt-8 md:mt-12 grid grid-cols-1 lg:grid-cols-3 gap-10 md:gap-14">
           <div className="lg:col-span-2">
             <div className="flex flex-wrap items-start justify-between gap-4">
               <div>
@@ -38,7 +38,7 @@ export default function PropertyDetail() {
               <p className="font-display text-3xl text-brass-600">{property.price}</p>
             </div>
 
-            <div className="mt-8 flex items-center gap-8 border-y border-charcoal-900/10 py-6">
+            <div className="mt-8 flex flex-wrap items-center gap-4 sm:gap-8 border-y border-charcoal-900/10 py-6">
               <span className="flex items-center gap-2 text-sm text-charcoal-900/70"><BedDouble size={18} className="text-brass-500"/> {property.beds} Bedrooms</span>
               <span className="flex items-center gap-2 text-sm text-charcoal-900/70"><Bath size={18} className="text-brass-500"/> {property.baths} Bathrooms</span>
               <span className="flex items-center gap-2 text-sm text-charcoal-900/70"><Ruler size={18} className="text-brass-500"/> {property.area}</span>

@@ -5,7 +5,7 @@ import { agents } from '../data.js'
 
 export default function AgentsPreview() {
   return (
-    <section className="bg-stone-100/60 py-28">
+    <section className="bg-stone-100/60 py-16 md:py-28">
       <div className="mx-auto max-w-7xl px-6">
         <div className="flex flex-wrap items-end justify-between gap-6 mb-14">
           <div className="max-w-xl">

@@ -9,7 +9,7 @@ const testimonials = [
 
 export default function Testimonials() {
   return (
-    <section className="mx-auto max-w-7xl px-6 py-28">
+    <section className="mx-auto max-w-7xl px-6 py-16 md:py-28">
       <div className="max-w-xl mx-auto text-center">
         <p className="eyebrow mb-4">Client Stories</p>
         <h2 className="section-heading">Trusted by discerning buyers</h2>

@@ -22,7 +22,7 @@ export default function Properties() {
 
   return (
     <>
-      <section className="pt-40 pb-20 bg-stone-100/60">
+      <section className="pt-32 pb-16 md:pt-40 md:pb-20 bg-stone-100/60">
         <div className="mx-auto max-w-7xl px-6 text-center">
           <p className="eyebrow mb-4">Our Portfolio</p>
           <h1 className="section-heading">All Properties</h1>

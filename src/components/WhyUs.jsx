@@ -10,7 +10,7 @@ const points = [
 
 export default function WhyUs() {
   return (
-    <section className="mx-auto max-w-7xl px-6 py-28 grid grid-cols-1 lg:grid-cols-2 gap-16 items-center">
+    <section className="mx-auto max-w-7xl px-6 py-16 md:py-28 grid grid-cols-1 lg:grid-cols-2 gap-10 lg:gap-16 items-center">
       <motion.div initial={{ opacity: 0, x: -24 }} whileInView={{ opacity: 1, x: 0 }} viewport={{ once: true }} transition={{ duration: 0.6 }}>
         <img
           src="https://images.unsplash.com/photo-1600585154526-990dced4db0d?auto=format&fit=crop&w=1000&q=80"

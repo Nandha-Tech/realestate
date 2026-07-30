@@ -13,12 +13,11 @@ const values = [
 export default function About() {
   return (
     <>
-      <section className="relative pt-40 pb-28 overflow-hidden">
+      <section className="relative pt-32 pb-20 md:pt-40 md:pb-28 overflow-hidden">
         <div className="absolute inset-0">
-          <img
-            src="https://images.unsplash.com/photo-1600607687920-4e2a09cf159d?auto=format&fit=crop&w=2000&q=80"
-            alt="Luxury estate exterior"
-            className="h-full w-full object-cover"
+          <div 
+            className="absolute inset-0 bg-cover bg-center bg-no-repeat"
+            style={{ backgroundImage: `url('https://images.unsplash.com/photo-1600607687920-4e2a09cf159d?auto=format&fit=crop&w=2000&q=80')` }}
           />
           <div className="absolute inset-0 bg-charcoal-950/75" />
         </div>
@@ -34,7 +33,7 @@ export default function About() {
         </div>
       </section>
 
-      <section className="mx-auto max-w-7xl px-6 py-28 grid grid-cols-1 lg:grid-cols-2 gap-16 items-center">
+      <section className="mx-auto max-w-7xl px-6 py-16 md:py-28 grid grid-cols-1 lg:grid-cols-2 gap-10 lg:gap-16 items-center">
         <motion.div initial={{ opacity: 0, x: -24 }} whileInView={{ opacity: 1, x: 0 }} viewport={{ once: true }} transition={{ duration: 0.6 }}>
           <img
             src="https://images.unsplash.com/photo-1560184897-ae75f418493e?auto=format&fit=crop&w=1000&q=80"
@@ -58,7 +57,7 @@ export default function About() {
         </motion.div>
       </section>
 
-      <section className="bg-stone-100/60 py-28">
+      <section className="bg-stone-100/60 py-16 md:py-28">
         <div className="mx-auto max-w-7xl px-6">
           <div className="max-w-xl mx-auto text-center">
             <p className="eyebrow mb-4">What Guides Us</p>
@@ -87,7 +86,7 @@ export default function About() {
       </section>
 
       <Stats />
-      <div className="pt-28">
+      <div className="pt-16 md:pt-28">
         <CtaBand />
       </div>
     </>

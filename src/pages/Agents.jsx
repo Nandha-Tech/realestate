@@ -13,7 +13,7 @@ const extended = [
 export default function Agents() {
   return (
     <>
-      <section className="pt-40 pb-20 bg-stone-100/60">
+      <section className="pt-32 pb-16 md:pt-40 md:pb-20 bg-stone-100/60">
         <div className="mx-auto max-w-7xl px-6 text-center">
           <p className="eyebrow mb-4">Our Team</p>
           <h1 className="section-heading">Agents you can rely on</h1>

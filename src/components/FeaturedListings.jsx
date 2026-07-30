@@ -5,7 +5,7 @@ import PropertyCard from './PropertyCard.jsx'
 
 export default function FeaturedListings() {
   return (
-    <section className="mx-auto max-w-7xl px-6 py-28">
+    <section className="mx-auto max-w-7xl px-6 py-16 md:py-28">
       <div className="flex flex-wrap items-end justify-between gap-6 mb-14">
         <div className="max-w-xl">
           <p className="eyebrow mb-4">Curated Selection</p>
